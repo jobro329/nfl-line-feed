@@ -1,6 +1,6 @@
-# NFL line feed: Fri Dec 4 4:01 AM ET
+# NFL line feed: Fri Dec 4 6:41 AM ET
 
-Snapshot 2026-12-04T09:01:00Z UTC · 28 upcoming games · API credits left this month: 485
+Snapshot 2026-12-04T11:41:00Z UTC · 28 upcoming games · API credits left this month: 482
 
 Consensus = median across books. Spreads shown as favourite and line. ML % = no-vig home win probability. Moves are vs the first pull that saw the game.
 
@@ -8,7 +8,7 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 
 - **DET@ATL** (Sun Dec 6 1:00 PM ET): spread +1.5 toward DET; total +4.5; ML -5pts ATL
 - **GB@NO** (Sun Dec 6 1:00 PM ET): total -2.5
-- **WAS@TEN** (Sun Dec 6 1:00 PM ET): total -3.5; big move since last pull
+- **WAS@TEN** (Sun Dec 6 1:00 PM ET): total -3.5
 - **JAX@CHI** (Sun Dec 6 1:00 PM ET): total -5.5
 - **CIN@CLE** (Sun Dec 6 1:00 PM ET): spread +2 toward CIN; crossed 7; total -5; ML -7pts CLE
 - **MIA@DEN** (Sun Dec 6 4:05 PM ET): spread -2.25 toward DEN; total -3
@@ -16,7 +16,7 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 - **BUF@NE** (Sun Dec 6 4:25 PM ET): spread -4 toward NE; crossed 10; ML +6pts NE
 - **CAR@MIN** (Sun Dec 6 4:25 PM ET): spread -2.5 toward MIN; crossed 7; total +2.25; ML +6pts MIN
 - **HOU@PIT** (Sun Dec 6 8:20 PM ET): crossed 3; total -5.5; ML +4pts PIT
-- **KC@CIN** (Sun Dec 13 1:00 PM ET): spread +1.5 toward KC; big move since last pull
+- **KC@CIN** (Sun Dec 13 1:00 PM ET): spread +1.5 toward KC
 - **HOU@WAS** (Sun Dec 13 1:00 PM ET): spread -1 toward WAS
 
 ## Board
@@ -61,26 +61,26 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 | GB@NO | -5.5 -122 draftkings | +6.5 -113 betrivers | o43 -113 lowvig | u44 -115 bovada | -269 draftkings | +235 fanduel |
 | LAC@TB | +6.5 -111 pinnacle | -6 -107 lowvig | o40.5 -115 betrivers | u41.5 -111 pinnacle | +245 fanduel | -280 espnbet |
 | WAS@TEN | -3.5 -105 lowvig | +4 -114 betrivers | o42.5 -115 fanduel | u43.5 -113 draftkings | -190 fanduel | +180 lowvig |
-| JAX@CHI | +3 -106 pinnacle | -3 -102 lowvig | o44.5 +100 fanduel | u45 -119 pinnacle | +145 pinnacle | -155 espnbet |
-| CIN@CLE | -7 -109 lowvig | +7.5 -119 pinnacle | o42.5 -110 fanduel | u43 -114 pinnacle | -335 betrivers | +310 fanduel |
+| JAX@CHI | +3 -105 pinnacle | -2.5 -132 lowvig | o44 -107 lowvig | u44.5 -109 draftkings | +146 pinnacle | -155 espnbet |
+| CIN@CLE | -7 -109 lowvig | +7.5 -119 pinnacle | o42.5 -105 espnbet | u43 -115 pinnacle | -335 betrivers | +300 fanduel |
 | MIA@DEN | +17 -114 pinnacle | -16.5 -107 lowvig | o36 -107 lowvig | u36.5 -107 pinnacle | +1100 fanduel | -1340 draftkings |
 | PHI@ARI | -4.5 -102 pinnacle | +5 -109 betrivers | o38 -107 lowvig | u38.5 -112 betrivers | -207 draftkings | +195 espnbet |
 | BUF@NE | -8.5 -110 betmgm | +10 -122 pinnacle | o43.5 -113 betrivers | u44.5 -110 espnbet | -458 pinnacle | +410 betrivers |
 | CAR@MIN | +7 -105 espnbet | -6.5 -120 fanduel | o44.5 -105 fanduel | u44.5 -105 espnbet | +270 espnbet | -309 pinnacle |
-| HOU@PIT | -1.5 -115 espnbet | +2.5 -105 draftkings | o37.5 -110 betmgm | u38 -109 lowvig | -128 pinnacle | +116 draftkings |
-| DAL@SEA | +6.5 -105 draftkings | -6.5 -105 lowvig | o51.5 -108 betrivers | u52 -112 bovada | +270 fanduel | -286 pinnacle |
+| HOU@PIT | -1.5 -115 espnbet | +2.5 -105 draftkings | o37.5 -110 betmgm | u38 -109 lowvig | -128 pinnacle | +115 draftkings |
+| DAL@SEA | +6.5 -105 draftkings | -6.5 -105 lowvig | o51.5 -108 betrivers | u52 -110 betmgm | +270 fanduel | -286 pinnacle |
 | MIN@NE | -5 -110 lowvig | +6.5 -110 fanduel | o38.5 -107 lowvig | u39.5 -117 draftkings | -275 fanduel | +232 draftkings |
 | TEN@DET | +12.5 -105 lowvig | -11.5 -108 betrivers | o54.5 -110 betrivers | u55.5 -110 draftkings | +640 fanduel | -820 draftkings |
 | KC@CIN | +1.5 -120 fanduel | +1.5 -123 draftkings | o48.5 -106 draftkings | u49.5 -110 fanduel | -106 fanduel | -108 draftkings |
 | NO@CAR | +6.5 +100 lowvig | -6.5 -105 fanduel | o44.5 -104 draftkings | u45.5 -115 fanduel | +239 draftkings | -280 fanduel |
-| CHI@MIA | -15.5 -110 draftkings | +16 -110 lowvig | o43.5 -107 lowvig | u44.5 -110 draftkings | -1240 draftkings | +980 fanduel |
+| CHI@MIA | -15.5 -110 draftkings | +16 -110 lowvig | o43 -107 lowvig | u44.5 -110 draftkings | -1240 draftkings | +980 fanduel |
 | HOU@WAS | -1.5 -105 lowvig | +2.5 -110 draftkings | o45.5 -110 fanduel | u46.5 -110 draftkings | -130 fanduel | +116 draftkings |
-| DEN@NYJ | -3 -110 lowvig | +3.5 -115 draftkings | o42 -107 lowvig | u42.5 +100 fanduel | -167 betrivers | +148 draftkings |
-| ATL@CLE | +1.5 +100 lowvig | -1.5 -105 draftkings | o40.5 -107 lowvig | u40.5 -105 fanduel | +102 fanduel | -115 draftkings |
+| DEN@NYJ | -3 -110 lowvig | +3.5 -115 draftkings | o42 -102 lowvig | u42.5 +100 fanduel | -167 betrivers | +148 draftkings |
+| ATL@CLE | +1.5 +100 lowvig | -1.5 -105 draftkings | o40.5 -102 lowvig | u40.5 -105 fanduel | +102 fanduel | -115 draftkings |
 | TB@BAL | +2.5 -105 lowvig | -1.5 -114 draftkings | o43.5 -115 draftkings | u44.5 -115 fanduel | +118 fanduel | -128 draftkings |
-| IND@PHI | +3.5 -109 draftkings | -3 -110 lowvig | o42.5 -107 lowvig | u42.5 -107 lowvig | +160 fanduel | -185 draftkings |
+| IND@PHI | +3.5 -109 draftkings | -3 -110 lowvig | o42.5 -102 lowvig | u42.5 -109 betrivers | +160 fanduel | -185 draftkings |
 | LAC@LV | +3.5 -110 lowvig | -3 -115 draftkings | o42.5 -119 draftkings | u43.5 -110 fanduel | +155 betrivers | -167 draftkings |
 | LA@SF | +3.5 -110 fanduel | -3.5 +100 lowvig | o46 -102 lowvig | u47.5 -118 betrivers | +165 betrivers | -180 draftkings |
-| NYG@SEA | +7 -108 draftkings | -7 +110 lowvig | o41 -107 lowvig | u41.5 -105 draftkings | +275 betrivers | -322 draftkings |
+| NYG@SEA | +7 -108 draftkings | -7 +110 lowvig | o41 -102 lowvig | u41.5 -105 draftkings | +275 betrivers | -322 draftkings |
 | BUF@GB | -2.5 -116 lowvig | +3 -110 betrivers | o46 -107 lowvig | u46.5 -105 fanduel | -151 draftkings | +133 betrivers |
 | PIT@JAX | +7 -107 draftkings | -6.5 -105 lowvig | o42 -107 lowvig | u42.5 -110 draftkings | +260 draftkings | -295 fanduel |
