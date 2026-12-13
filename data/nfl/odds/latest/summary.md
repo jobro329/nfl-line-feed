@@ -1,41 +1,25 @@
-# NFL line feed: Sat Dec 12 9:20 PM ET
+# NFL line feed: Sun Dec 13 2:31 PM ET
 
-Snapshot 2026-12-13T02:20:00Z UTC · 30 upcoming games · API credits left this month: 425
+Snapshot 2026-12-13T19:31:00Z UTC · 21 upcoming games · API credits left this month: 422
 
 Consensus = median across books. Spreads shown as favourite and line. ML % = no-vig home win probability. Moves are vs the first pull that saw the game.
 
 ## Flags
 
-- **NO@CAR** (Sun Dec 13 1:00 PM ET): spread +1 toward NO
-- **TEN@DET** (Sun Dec 13 1:00 PM ET): spread +3 toward TEN; crossed 10; total -1.5; ML -6pts DET
-- **HOU@WAS** (Sun Dec 13 1:00 PM ET): crossed 3; total -1.5; ML -5pts WAS
-- **KC@CIN** (Sun Dec 13 1:00 PM ET): spread +4 toward KC; ML -9pts CIN
-- **ATL@CLE** (Sun Dec 13 1:00 PM ET): spread -1.5 toward CLE; crossed 3; total -4.5; ML +9pts CLE
-- **IND@PHI** (Sun Dec 13 1:00 PM ET): crossed 3; ML -5pts PHI
-- **CHI@MIA** (Sun Dec 13 1:00 PM ET): total -4; big move since last pull
-- **LAC@LV** (Sun Dec 13 4:05 PM ET): crossed 3
-- **LA@SF** (Sun Dec 13 4:25 PM ET): spread -2 toward SF; ML +5pts SF
-- **NYG@SEA** (Sun Dec 13 4:25 PM ET): spread -2.5 toward SEA; crossed 7; total -2; ML +5pts SEA
-- **BUF@GB** (Sun Dec 13 8:20 PM ET): crossed 3; total +4
+- **LAC@LV** (Sun Dec 13 4:05 PM ET): crossed 3; ML -3pts LV
+- **LA@SF** (Sun Dec 13 4:25 PM ET): spread -2 toward SF; ML +4pts SF
+- **NYG@SEA** (Sun Dec 13 4:25 PM ET): spread -2.5 toward SEA; crossed 7; total -1.5; ML +5pts SEA
+- **BUF@GB** (Sun Dec 13 8:20 PM ET): crossed 3; total +5
 - **PIT@JAX** (Mon Dec 14 8:15 PM ET): total -5
 
 ## Board
 
 | Game | Kickoff | Spread open → now | Moved | Pinnacle | Total open → now | Home ML open → now | Books |
 |---|---|---|---|---|---|---|---|
-| TB@BAL | Sun Dec 13 1:00 PM ET | BAL -2 → BAL -2.5 | 0.5 toward BAL | BAL -2.5 | 44 → 43.5 | 56% → 55% | 9 |
-| NO@CAR | Sun Dec 13 1:00 PM ET | CAR -6.5 → CAR -5.5 | 1 toward NO | CAR -6 | 45 → 45.5 | 71% → 69% | 9 |
-| TEN@DET | Sun Dec 13 1:00 PM ET | DET -12.5 → DET -9.5 | 3 toward TEN | DET -10 | 55 → 53.5 | 86% → 80% | 9 |
-| HOU@WAS | Sun Dec 13 1:00 PM ET | HOU -2.5 → HOU -3 | 0.5 toward HOU | HOU -3 | 46.5 → 45 | 45% → 40% | 9 |
-| KC@CIN | Sun Dec 13 1:00 PM ET | CIN -1.5 → KC -2.5 | 4 toward KC | KC -2.5 | 49.5 → 48.5 | 52% → 43% | 9 |
-| DEN@NYJ | Sun Dec 13 1:00 PM ET | DEN -3 → DEN -3 |  | DEN -3 | 42.5 → 43 | 39% → 41% | 9 |
-| ATL@CLE | Sun Dec 13 1:00 PM ET | CLE -1.5 → CLE -3 | 1.5 toward CLE | CLE -3.5 | 40.5 → 36 | 52% → 61% | 9 |
-| IND@PHI | Sun Dec 13 1:00 PM ET | PHI -3.5 → PHI -3 | 0.5 toward IND | PHI -3 | 42.5 → 42.5 | 63% → 58% | 9 |
-| CHI@MIA | Sun Dec 13 1:00 PM ET | CHI -16 → CHI -16.5 | 0.5 toward CHI | CHI -17 | 44 → 40 | 9% → 8% | 9 |
-| LAC@LV | Sun Dec 13 4:05 PM ET | LV -3.5 → LV -3 | 0.5 toward LAC | LV -3 | 43 → 43.5 | 63% → 60% | 9 |
-| LA@SF | Sun Dec 13 4:25 PM ET | SF -3.5 → SF -5.5 | 2 toward SF | SF -6 | 47 → 46.5 | 64% → 69% | 9 |
-| NYG@SEA | Sun Dec 13 4:25 PM ET | SEA -7 → SEA -9.5 | 2.5 toward SEA | SEA -10 | 41.5 → 39.5 | 74% → 79% | 9 |
-| BUF@GB | Sun Dec 13 8:20 PM ET | BUF -3 → BUF -2.5 | 0.5 toward GB | BUF -2.5 | 46.5 → 50.5 | 41% → 43% | 9 |
+| LAC@LV | Sun Dec 13 4:05 PM ET | LV -3.5 → LV -3 | 0.5 toward LAC | LV -3 | 43 → 43.5 | 63% → 59% | 9 |
+| LA@SF | Sun Dec 13 4:25 PM ET | SF -3.5 → SF -5.5 | 2 toward SF | SF -5.5 | 47 → 46.5 | 64% → 68% | 9 |
+| NYG@SEA | Sun Dec 13 4:25 PM ET | SEA -7 → SEA -9.5 | 2.5 toward SEA | SEA -10 | 41.5 → 40 | 74% → 79% | 9 |
+| BUF@GB | Sun Dec 13 8:20 PM ET | BUF -3 → BUF -2.5 | 0.5 toward GB | BUF -2.5 | 46.5 → 51.5 | 41% → 42% | 9 |
 | PIT@JAX | Mon Dec 14 8:15 PM ET | JAX -6.5 → JAX -6.5 |  | JAX -6.5 | 42.5 → 37.5 | 72% → 72% | 9 |
 | SF@LAC | Thu Dec 17 8:15 PM ET | SF -13.5 → SF -13.5 |  |  | 46.5 → 46.5 | 12% → 12% | 5 |
 | SEA@PHI | Sat Dec 19 5:00 PM ET | SEA -7.5 → SEA -7.5 |  |  | 40 → 40.5 | 22% → 22% | 5 |
@@ -58,20 +42,11 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 
 | Game | Away spread | Home spread | Over | Under | Away ML | Home ML |
 |---|---|---|---|---|---|---|
-| TB@BAL | +2.5 -104 lowvig | -2.5 -105 espnbet | o43 -113 lowvig | u43.5 -110 betmgm | +121 pinnacle | -132 draftkings |
-| NO@CAR | +6 -111 pinnacle | -5.5 -108 draftkings | o44.5 -118 betrivers | u45.5 -110 fanduel | +216 pinnacle | -245 betrivers |
-| TEN@DET | +10 -114 lowvig | -9.5 -109 draftkings | o53.5 -105 espnbet | u54.5 -113 pinnacle | +440 fanduel | -464 pinnacle |
-| HOU@WAS | -3 -107 lowvig | +3 -103 lowvig | o44.5 -120 betrivers | u45.5 -115 draftkings | -155 draftkings | +144 betonlineag |
-| KC@CIN | -2.5 -105 bovada | +2.5 +100 espnbet | o48.5 -104 fanduel | u48.5 +100 bovada | -132 bovada | +126 lowvig |
-| DEN@NYJ | -2.5 -124 fanduel | +3 -108 pinnacle | o42.5 -118 betrivers | u43.5 -112 betmgm | -155 lowvig | +145 pinnacle |
-| ATL@CLE | +3.5 -115 betrivers | -3 -114 lowvig | o35.5 -112 fanduel | u36.5 -115 pinnacle | +152 fanduel | -169 pinnacle |
-| IND@PHI | +3 -112 lowvig | -2.5 -116 fanduel | o42 -111 pinnacle | u42.5 -107 lowvig | +135 betonlineag | -144 fanduel |
-| CHI@MIA | -16.5 -114 betrivers | +17 -107 pinnacle | o39.5 -110 espnbet | u40.5 -115 fanduel | -1667 betrivers | +1100 espnbet |
-| LAC@LV | +3 +101 pinnacle | -3 -105 lowvig | o43.5 -104 draftkings | u43.5 -107 lowvig | +150 pinnacle | -162 lowvig |
-| LA@SF | +6 -114 pinnacle | -5.5 -108 draftkings | o46.5 -107 lowvig | u46.5 -107 lowvig | +220 betrivers | -240 espnbet |
-| NYG@SEA | +10 -123 pinnacle | -8.5 -115 fanduel | o39.5 -115 espnbet | u40.5 -120 fanduel | +385 fanduel | -432 pinnacle |
-| BUF@GB | -2.5 -109 lowvig | +2.5 -101 lowvig | o50.5 -106 pinnacle | u51.5 -120 espnbet | -141 pinnacle | +125 betrivers |
-| PIT@JAX | +6.5 -101 lowvig | -6.5 -108 betrivers | o37 -114 lowvig | u38 -109 pinnacle | +260 fanduel | -275 betrivers |
+| LAC@LV | +3 -107 lowvig | -3 +100 betmgm | o43.5 -103 draftkings | u43.5 -107 lowvig | +141 lowvig | -155 pinnacle |
+| LA@SF | +5.5 -109 pinnacle | -4.5 -113 draftkings | o46.5 -104 pinnacle | u46.5 -107 lowvig | +209 pinnacle | -232 draftkings |
+| NYG@SEA | +10 -120 lowvig | -8.5 -120 fanduel | o39.5 -115 espnbet | u40.5 -117 pinnacle | +385 fanduel | -429 pinnacle |
+| BUF@GB | -2.5 -110 lowvig | +2.5 +102 pinnacle | o50.5 -114 betrivers | u51.5 -111 draftkings | -144 fanduel | +130 pinnacle |
+| PIT@JAX | +6.5 -106 lowvig | -6.5 -104 lowvig | o37 -114 lowvig | u38 -113 betrivers | +245 fanduel | -275 betrivers |
 | SF@LAC | -13 -110 lowvig | +13.5 -108 betrivers | o46.5 -107 lowvig | u46.5 -104 draftkings | -1060 draftkings | +750 betrivers |
 | SEA@PHI | -7 -111 draftkings | +8 -113 betrivers | o40 -107 lowvig | u40.5 -110 fanduel | -370 fanduel | +340 betrivers |
 | CHI@BUF | +2.5 -105 lowvig | -1.5 -110 draftkings | o51.5 -104 betrivers | u52.5 -115 draftkings | +107 betrivers | -122 fanduel |
