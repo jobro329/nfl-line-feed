@@ -1,12 +1,12 @@
-# NFL line feed: Thu Dec 17 8:46 PM ET
+# NFL line feed: Thu Dec 17 9:47 PM ET
 
-Snapshot 2026-12-18T01:46:00Z UTC · 31 upcoming games · API credits left this month: 389
+Snapshot 2026-12-18T02:47:00Z UTC · 31 upcoming games · API credits left this month: 386
 
 Consensus = median across books. Spreads shown as favourite and line. ML % = no-vig home win probability. Moves are vs the first pull that saw the game.
 
 ## Flags
 
-- **SEA@PHI** (Sat Dec 19 5:00 PM ET): spread +4 toward SEA; crossed 10; ML -5pts PHI
+- **SEA@PHI** (Sat Dec 19 5:00 PM ET): spread +4 toward SEA; crossed 10; ML -6pts PHI
 - **CHI@BUF** (Sat Dec 19 8:20 PM ET): spread -1 toward BUF; crossed 3; total +5; ML +6pts BUF
 - **CIN@CAR** (Sun Dec 20 1:00 PM ET): total +4.5
 - **JAX@HOU** (Sun Dec 20 1:00 PM ET): spread -4.5 toward HOU; crossed 3; total -6; ML +13pts HOU
@@ -20,13 +20,12 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 - **DET@MIN** (Sun Dec 20 8:20 PM ET): spread -2 toward MIN; crossed 3; ML +9pts MIN
 - **NE@KC** (Mon Dec 21 8:15 PM ET): spread -1 toward KC; crossed 10; total -5
 - **CLE@BAL** (Sun Dec 27 1:00 PM ET): spread -1 toward BAL
-- **CAR@PIT** (Sun Dec 27 1:00 PM ET): big move since last pull
 
 ## Board
 
 | Game | Kickoff | Spread open → now | Moved | Pinnacle | Total open → now | Home ML open → now | Books |
 |---|---|---|---|---|---|---|---|
-| SEA@PHI | Sat Dec 19 5:00 PM ET | SEA -7.5 → SEA -11.5 | 4 toward SEA | SEA -11.5 | 40 → 39 | 22% → 17% | 9 |
+| SEA@PHI | Sat Dec 19 5:00 PM ET | SEA -7.5 → SEA -11.5 | 4 toward SEA | SEA -11.5 | 40 → 39 | 22% → 16% | 9 |
 | CHI@BUF | Sat Dec 19 8:20 PM ET | BUF -2 → BUF -3 | 1 toward BUF | BUF -3 | 51.5 → 56.5 | 54% → 60% | 9 |
 | CIN@CAR | Sun Dec 20 1:00 PM ET | CIN -3.5 → CIN -3.5 |  | CIN -3.5 | 51.5 → 56 | 38% → 37% | 9 |
 | CLE@NYG | Sun Dec 20 1:00 PM ET | NYG -3 → NYG -3 |  | NYG -3 | 41 → 41.5 | 57% → 59% | 9 |
@@ -62,7 +61,7 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 
 | Game | Away spread | Home spread | Over | Under | Away ML | Home ML |
 |---|---|---|---|---|---|---|
-| SEA@PHI | -11 -112 bovada | +11.5 -107 lowvig | o38.5 -115 draftkings | u39.5 -114 betrivers | -600 bovada | +570 fanduel |
+| SEA@PHI | -11 -108 bovada | +11.5 -105 lowvig | o38.5 -115 draftkings | u39.5 -115 fanduel | -520 pinnacle | +550 betrivers |
 | CHI@BUF | +3 -101 lowvig | -3 -105 fanduel | o56.5 -107 lowvig | u57.5 -115 espnbet | +145 betonlineag | -154 fanduel |
 | CIN@CAR | -3.5 +100 fanduel | +3.5 -107 betonlineag | o55.5 -108 betrivers | u56.5 -115 espnbet | -174 fanduel | +163 betonlineag |
 | CLE@NYG | +3 -104 pinnacle | -3 -101 lowvig | o40.5 -114 betrivers | u41.5 -109 pinnacle | +143 pinnacle | -152 draftkings |
