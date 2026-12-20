@@ -1,14 +1,11 @@
-# NFL line feed: Sun Dec 20 3:18 PM ET
+# NFL line feed: Sun Dec 20 5:52 PM ET
 
-Snapshot 2026-12-20T20:18:00Z UTC · 21 upcoming games · API credits left this month: 356
+Snapshot 2026-12-20T22:52:00Z UTC · 18 upcoming games · API credits left this month: 353
 
 Consensus = median across books. Spreads shown as favourite and line. ML % = no-vig home win probability. Moves are vs the first pull that saw the game.
 
 ## Flags
 
-- **NYJ@ARI** (Sun Dec 20 4:05 PM ET): spread +1.5 toward NYJ; crossed 3; total -2.5; ML -6pts ARI
-- **DAL@LA** (Sun Dec 20 4:25 PM ET): spread +3 toward DAL; ML -7pts LA
-- **DEN@LV** (Sun Dec 20 4:25 PM ET): spread +2 toward DEN; ML -6pts LV
 - **DET@MIN** (Sun Dec 20 8:20 PM ET): spread -1 toward MIN; crossed 3; ML +7pts MIN
 - **NE@KC** (Mon Dec 21 8:15 PM ET): spread -1 toward KC; crossed 10; total -5.5
 - **HOU@PHI** (Thu Dec 24 8:15 PM ET): spread +1.75 toward HOU; crossed 7; total -2.5; ML -5pts PHI
@@ -19,10 +16,7 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 
 | Game | Kickoff | Spread open → now | Moved | Pinnacle | Total open → now | Home ML open → now | Books |
 |---|---|---|---|---|---|---|---|
-| NYJ@ARI | Sun Dec 20 4:05 PM ET | NYJ -3 → NYJ -4.5 | 1.5 toward NYJ | NYJ -5 | 45.5 → 43 | 41% → 35% | 9 |
-| DAL@LA | Sun Dec 20 4:25 PM ET | LA -6.5 → LA -3.5 | 3 toward DAL | LA -3.5 | 51.5 → 51.5 | 71% → 65% | 9 |
-| DEN@LV | Sun Dec 20 4:25 PM ET | DEN -4.5 → DEN -6.5 | 2 toward DEN | DEN -7 | 43.5 → 44.5 | 33% → 28% | 9 |
-| DET@MIN | Sun Dec 20 8:20 PM ET | MIN -2.5 → MIN -3.5 | 1 toward MIN | MIN -4 | 45.5 → 45.5 | 56% → 63% | 9 |
+| DET@MIN | Sun Dec 20 8:20 PM ET | MIN -2.5 → MIN -3.5 | 1 toward MIN | MIN -4 | 45.5 → 46.5 | 56% → 63% | 9 |
 | NE@KC | Mon Dec 21 8:15 PM ET | KC -9.5 → KC -10.5 | 1 toward KC | KC -10.5 | 42.5 → 37 | 81% → 83% | 9 |
 | HOU@PHI | Thu Dec 24 8:15 PM ET | HOU -6.5 → HOU -8.25 | 1.75 toward HOU |  | 42 → 39.5 | 28% → 23% | 4 |
 | GB@CHI | Fri Dec 25 1:00 PM ET | CHI -4.5 → CHI -4.5 |  |  | 49.25 → 49.5 | 68% → 68% | 4 |
@@ -45,10 +39,7 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 
 | Game | Away spread | Home spread | Over | Under | Away ML | Home ML |
 |---|---|---|---|---|---|---|
-| NYJ@ARI | -4 -112 bovada | +5 -117 pinnacle | o42.5 -120 espnbet | u43.5 -112 pinnacle | -201 pinnacle | +188 fanduel |
-| DAL@LA | +4 -103 lowvig | -3.5 -105 espnbet | o51 -115 betonlineag | u52.5 -112 betrivers | +179 draftkings | -185 espnbet |
-| DEN@LV | -6.5 -108 lowvig | +7 -113 pinnacle | o44.5 -102 pinnacle | u44.5 -107 lowvig | -265 betrivers | +250 fanduel |
-| DET@MIN | +4 -113 pinnacle | -3.5 +100 espnbet | o45.5 -109 lowvig | u46 -111 pinnacle | +168 fanduel | -175 espnbet |
+| DET@MIN | +4 -112 pinnacle | -3.5 +100 espnbet | o45.5 -112 fanduel | u46.5 -107 lowvig | +168 fanduel | -175 espnbet |
 | NE@KC | +10.5 +100 lowvig | -10.5 -106 betrivers | o36.5 -115 fanduel | u37.5 -114 betrivers | +475 espnbet | -590 draftkings |
 | HOU@PHI | -8 -108 betrivers | +8.5 -110 draftkings | o39.5 -106 fanduel | u39.5 -105 espnbet | -414 draftkings | +330 fanduel |
 | GB@CHI | +4.5 -110 fanduel | -4.5 -105 draftkings | o49.5 -113 betrivers | u49.5 -104 draftkings | +200 fanduel | -229 draftkings |
