@@ -1,13 +1,13 @@
-# NFL line feed: Thu Dec 24 9:45 PM ET
+# NFL line feed: Thu Dec 24 10:28 PM ET
 
-Snapshot 2026-12-25T02:45:00Z UTC · 31 upcoming games · API credits left this month: 311
+Snapshot 2026-12-25T03:28:00Z UTC · 31 upcoming games · API credits left this month: 308
 
 Consensus = median across books. Spreads shown as favourite and line. ML % = no-vig home win probability. Moves are vs the first pull that saw the game.
 
 ## Flags
 
 - **GB@CHI** (Fri Dec 25 1:00 PM ET): spread +1 toward GB; ML -5pts CHI
-- **BUF@DEN** (Fri Dec 25 4:30 PM ET): crossed 3; total +5; ML -3pts DEN
+- **BUF@DEN** (Fri Dec 25 4:30 PM ET): crossed 3; total +5; ML -4pts DEN
 - **LA@SEA** (Fri Dec 25 8:15 PM ET): spread +1 toward LA; total -1.5
 - **CIN@IND** (Sat Dec 26 4:30 PM ET): total +2.25; ML +4pts IND
 - **WAS@MIN** (Sat Dec 26 8:00 PM ET): crossed 7; ML +5pts MIN
@@ -90,5 +90,5 @@ Consensus = median across books. Spreads shown as favourite and line. ML % = no-
 | PHI@SF | +17.5 -105 lowvig | -16.5 -109 betrivers | o45 -107 lowvig | u46.5 -110 draftkings | +980 fanduel | -1520 draftkings |
 | LV@ARI | -3 -109 draftkings | +3 +108 lowvig | o45.5 -109 draftkings | u46 -107 lowvig | -163 draftkings | +146 fanduel |
 | DET@CHI | +3.5 -105 lowvig | -3.5 -105 lowvig | o51 -113 lowvig | u52.5 -110 draftkings | +164 fanduel | -181 draftkings |
-| DEN@NE | -3 +100 lowvig | +3.5 -115 draftkings | o38.5 -110 fanduel | u39.5 -110 draftkings | -173 draftkings | +148 fanduel |
+| DEN@NE | -3 +100 lowvig | +3.5 -115 draftkings | o38.5 -105 fanduel | u39.5 -110 draftkings | -168 fanduel | +145 draftkings |
 | HOU@GB | +4.5 -105 lowvig | -4.5 -105 lowvig | o45.5 -110 fanduel | u46.5 -107 lowvig | +180 fanduel | -213 draftkings |
