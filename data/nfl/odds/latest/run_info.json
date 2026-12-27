@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-26T20:28:00Z",
-  "latest_snapshot_utc": "2026-12-26T20:28:00Z",
+  "generated_utc": "2026-12-27T01:55:00Z",
+  "latest_snapshot_utc": "2026-12-27T01:55:00Z",
   "season": 2026,
-  "games_in_pull": 28,
-  "upcoming_games": 28,
-  "games_closed": 66,
+  "games_in_pull": 24,
+  "upcoming_games": 26,
+  "games_closed": 68,
   "quota": {
-    "x-requests-remaining": "293",
-    "x-requests-used": "207",
+    "x-requests-remaining": "290",
+    "x-requests-used": "210",
     "x-requests-last": "3"
   },
   "bookmakers": [
